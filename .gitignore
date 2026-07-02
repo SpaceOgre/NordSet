@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.aar
+*.dex
+*.class
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Kotlin
+*.kotlin_module
+
+# Generated / reports
+lint-results*.html
+lint-results*.xml
+lint-results*.txt
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
